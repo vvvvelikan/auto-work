@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vvvvelikan.github.io/auto-work/sitemap.xml
